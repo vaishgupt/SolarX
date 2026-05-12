@@ -32,3 +32,22 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
+
+# =========================
+# ML Dataset & Models
+# =========================
+
+Data/
+models/
+
+# Model files
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Large files
+*.zip
+*.rar
+*.7z
