@@ -1,6 +1,9 @@
 # Solar Panel Defect Detection
 
-A lightweight computer vision application built with Streamlit and TensorFlow to classify defects on solar panels.
+A Deep Learning application built to classify defects on solar panels.
+- This project is a complete end-to-end demo: data, trained models, and user-facing UI.
+- It highlights skills in image classification, model deployment, and practical application design.
+- The app is easy to extend with new defect categories or improved models.
 
 ## ✅ Project Overview
 
@@ -62,12 +65,6 @@ streamlit run app.py
 - TensorFlow / Keras
 - NumPy
 - Pillow
-
-## 💡 What Recruiters Should Know
-
-- This project is a complete end-to-end demo: data, trained models, and user-facing UI.
-- It highlights skills in image classification, model deployment, and practical application design.
-- The app is easy to extend with new defect categories or improved models.
 
 ## 📌 Notes
 
